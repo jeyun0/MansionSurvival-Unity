@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>980108305257-bc55bav8577jfb2opek61f2uhpji141f.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.980108305257-bc55bav8577jfb2opek61f2uhpji141f</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBJ5mVKOEVmIrTJd77S5MMPUU_CIBixHjg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>980108305257</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.hybgames.mansionsurvival</string>
+	<key>PROJECT_ID</key>
+	<string>unity-mansion</string>
+	<key>STORAGE_BUCKET</key>
+	<string>unity-mansion.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:980108305257:ios:7c18581ece42ff51ebd3f8</string>
+	<key>DATABASE_URL</key>
+	<string>https://unity-mansion.firebaseio.com</string>
+</dict>
+</plist>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "980108305257",
+    "firebase_url": "https://unity-mansion.firebaseio.com",
+    "project_id": "unity-mansion",
+    "storage_bucket": "unity-mansion.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980108305257:android:2c769dfe88990040ebd3f8",
+        "android_client_info": {
+          "package_name": "com.hybgames.mansionsurvival"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980108305257-fol40sosir7rc2k8umgcq2ljk17pkm35.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlMQLa-1N8rZrOFX5uq7i9GP835ClVTAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980108305257-fol40sosir7rc2k8umgcq2ljk17pkm35.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "980108305257-bc55bav8577jfb2opek61f2uhpji141f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hybgames.mansionsurvival"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

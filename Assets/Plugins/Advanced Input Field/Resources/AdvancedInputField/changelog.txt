@@ -1,0 +1,13 @@
+1.9.7:
+- Feature: Implemented Password Character Live Processing Filter to demonstrate password input with last character being visible for 1 second
+- Feature: Implemented SpellChecker sample scene to demonstrate underlining of invalid words & using replace actions
+- Improvement: Modified ActionBar to add action pages, replace action & custom actions
+- Improvement: Support for one time code autofill on Android
+- Bugfix Android: Fixed CharacterLimit not being set properly
+- Bugfix Android: Fixed broken navigation bar when keyboard is active on some Android devices
+- Bugfix iOS: Fixed text replacement not working when character limit has been reached
+- Bugfix: Fix for bottom line shaking in long text
+- Bugfix: Fixed text selection in rich text when line gets wrapped at rich text tag
+- Bugfix: Fixed OnValueChanged event not getting called when enabling Rich Text Editing
+- Bugfix: Fixed mobile cursor visually jumping to text start or text end when dragging out of bounds
+- Bugfix: Fixed back/front mobile cursor glitch when using some specific Canvas settings
